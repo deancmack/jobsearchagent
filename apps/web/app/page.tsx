@@ -1,22 +1,15 @@
+import { BatchCreateForm } from '../components/BatchCreateForm'
+
 export default function HomePage() {
   return (
     <main style={{ maxWidth: 900, margin: '0 auto', padding: '2rem', fontFamily: 'sans-serif' }}>
       <h1>jobsearchagent</h1>
       <p>
-        Interactive frontend scaffold for the job batch workflow. This app will accept job links,
-        create a batch, track progress, prompt for pasted fallback descriptions when scrape/fetch fails,
-        and render final text output.
+        Submit a batch of job links to start the workflow. The app will create a batch in Supabase,
+        trigger the backend worker, and if scraping fails for any job, prompt you to paste fallback
+        job descriptions one at a time.
       </p>
-      <section style={{ marginTop: '2rem' }}>
-        <h2>Planned flow</h2>
-        <ol>
-          <li>Submit job links</li>
-          <li>Create batch in Supabase</li>
-          <li>Trigger worker</li>
-          <li>Pause for failed-link pasted fallback if needed</li>
-          <li>Resume and render final output</li>
-        </ol>
-      </section>
+      <BatchCreateForm />
     </main>
   )
 }
