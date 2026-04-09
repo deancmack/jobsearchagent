@@ -1,2 +1,0 @@
-"""Job Search Agent package."""
-
