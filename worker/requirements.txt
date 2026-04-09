@@ -1,0 +1,6 @@
+langgraph>=0.2.34
+openai>=1.46.0
+pydantic>=2.8.2
+requests>=2.32.3
+supabase>=2.6.0
+beautifulsoup4>=4.12.3
