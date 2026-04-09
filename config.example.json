@@ -1,0 +1,6 @@
+{
+  "request_timeout_seconds": 20,
+  "minimum_confidence": 0.75,
+  "minimum_raw_text_length": 1500,
+  "minimum_role_summary_length": 80
+}
